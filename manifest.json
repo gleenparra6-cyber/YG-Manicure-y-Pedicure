@@ -1,0 +1,13 @@
+
+{
+  "name": "Y&G Manicure y Pedicure",
+  "short_name": "Y&G",
+  "description": "Aplicación oficial de Y&G Manicure y Pedicure",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f5f0",
+  "theme_color": "#f7f5f0",
+  "lang": "es"
+}
